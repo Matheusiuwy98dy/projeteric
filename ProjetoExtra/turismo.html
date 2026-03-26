@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Horizonte Livre Turismo</title>
+
+<style>
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fundo com imagem */
+body {
+  font-family: Verdana, sans-serif;
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center/cover;
+  min-height: 100vh;
+}
+
+/* Camada escura */
+.overlay {
+  background-color: rgba(0,0,0,0.6);
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 3rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+header p {
+  font-size: 1.2em;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Cards de destinos */
+.cards {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: white;
+  flex: 1 1 250px;
+  padding: 1.5em;
+  border-radius: 12px;
+  border: 2px solid #ddd;
+  text-align: center;
+}
+
+.card h3 {
+  color: #00796b;
+  margin-bottom: 10px;
+}
+
+/* Lista dentro do card */
+.card ul {
+  list-style: none;
+  font-size: 0.9rem;
+}
+
+.card li {
+  margin: 5px 0;
+}
+
+/* Tabela */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+caption {
+  caption-side: top;
+  padding: 10px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+th {
+  background: #00796b;
+  color: white;
+  padding: 0.8em;
+}
+
+td {
+  padding: 0.8em;
+  border-bottom: 1px solid #ccc;
+  text-align: center;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  color: white;
+  margin-top: 2rem;
+  font-size: 0.8rem;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+  <h1>Horizonte Livre</h1>
+  <p>Descubra novos destinos e viva experiências incríveis</p>
+</header>
+
+<div class="container">
+
+  <!-- Cards -->
+  <div class="cards">
+
+    <div class="card">
+      <h3>🏖️ Praias</h3>
+      <ul>
+        <li>Porto de Galinhas</li>
+        <li>Fernando de Noronha</li>
+        <li>Jericoacoara</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>🏔️ Montanhas</h3>
+      <ul>
+        <li>Gramado</li>
+        <li>Campos do Jordão</li>
+        <li>Serra Gaúcha</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>🌆 Cidades</h3>
+      <ul>
+        <li>São Paulo</li>
+        <li>Rio de Janeiro</li>
+        <li>Salvador</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Tabela -->
+  <table>
+    <caption>Pacotes Promocionais</caption>
+    <tr>
+      <th>Destino</th>
+      <th>Dias</th>
+      <th>Preço</th>
+    </tr>
+    <tr>
+      <td>Porto de Galinhas</td>
+      <td>4</td>
+      <td>R$ 1.200</td>
+    </tr>
+    <tr>
+      <td>Gramado</td>
+      <td>3</td>
+      <td>R$ 900</td>
+    </tr>
+    <tr>
+      <td>Rio de Janeiro</td>
+      <td>5</td>
+      <td>R$ 1.500</td>
+    </tr>
+  </table>
+
+</div>
+
+<footer>
+  <p>📍 Pernambuco | 📞 (81) 98888-8888</p>
+</footer>
+
+</div>
+
+</body>
+</html>
